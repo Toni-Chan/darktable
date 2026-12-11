@@ -83,6 +83,7 @@ build/lib/darktable/plugins/introspection_rgbcurve.c
 build/lib/darktable/plugins/introspection_rgblevels.c
 build/lib/darktable/plugins/introspection_rotatepixels.c
 build/lib/darktable/plugins/introspection_satcurvergb.c
+build/lib/darktable/plugins/introspection_cmydensity.c
 build/lib/darktable/plugins/introspection_scalepixels.c
 build/lib/darktable/plugins/introspection_shadhi.c
 build/lib/darktable/plugins/introspection_sharpen.c
@@ -363,6 +364,7 @@ src/iop/rgbcurve.c
 src/iop/rgblevels.c
 src/iop/rotatepixels.c
 src/iop/satcurvergb.c
+src/iop/cmydensity.c
 src/iop/scalepixels.c
 src/iop/shadhi.c
 src/iop/sharpen.c

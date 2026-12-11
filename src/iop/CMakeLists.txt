@@ -181,6 +181,7 @@ add_iop(colorequal "colorequal.c")
 add_iop(contrastntexture "contrastntexture.c")
 add_iop(rasterfile "rasterfile.c")
 add_iop(satcurvergb "satcurvergb.c")
+add_iop(cmydensity "cmydensity.c")
 
 if(Rsvg2_FOUND)
   add_iop(watermark "watermark.c")

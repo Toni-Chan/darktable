@@ -1783,6 +1783,7 @@ void init_presets(dt_lib_module_t *self)
   AM("profile");
   AM("primaries");
   AM("satcurvergb");
+  AM("cmydensity");
   AM("gamma");
   AM("velvia");
 
@@ -1948,6 +1949,7 @@ void init_presets(dt_lib_module_t *self)
   AM("colorharmonizer");
   AM("primaries");
   AM("satcurvergb");
+  AM("cmydensity");
 
   SMG(C_("modulegroup", "correct"), "correct");
   AM("cacorrect");
